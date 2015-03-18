@@ -1,4 +1,3 @@
-# Static optimizations
 AST and bytecode static analysis and optimization.
 
 * Dead code elimination
