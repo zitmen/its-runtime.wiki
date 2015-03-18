@@ -1,4 +1,4 @@
-# It's Run Time
+# It's RunTime
 _This is my semestral project (winter term, 2011) @FIT CTU in Prague for MI-RUN (Runtime Systems) class._
 
 This project is composed of two main components: bytecode compiler (written in Java) and virtual machine (written in C++). It supports bytecode interpretation, garbage collecting and hotspot dynamic compilation (JIT compilation). For all memory operations (stack, heap, even the code if it's compiled at runtime) the Virtual Machine uses its own memory manager.
@@ -8,10 +8,10 @@ The language is hybrid of C++, CTalk and Java. It's mostly CTalk, but there are 
 **VM was tested only on WindowsXP Professional SP3 (32b) and Windows 7 (64b). Without JIT compilation is possible to run VM on 64b platform, but with JIT turned on it will fail!**
 
 **Further reading:**
-* `Syntax`
-* `Semantics`
-* `StaticOptimizations Static Optimizations`
-* `Runtime`
+* [Syntax](https://github.com/zitmen/its-runtime/wiki/Syntax-rules), [built-in functions](https://github.com/zitmen/its-runtime/wiki/Built-in-functions)
+* [Semantics](https://github.com/zitmen/its-runtime/wiki/Semantic-rules)
+* [Optimizations](https://github.com/zitmen/its-runtime/wiki/Static-optimizations)
+* [Runtime](https://github.com/zitmen/its-runtime/wiki/Runtime)
 
 **Possible improvements:**
 * Settings of bytecode generator and virtual machine could be set via command line arguments,
