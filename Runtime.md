@@ -1,4 +1,3 @@
-# Runtime
 Runtime environment and optimizations.
 
 * Symbol tables (variables, functions, built-in functions), stack.
