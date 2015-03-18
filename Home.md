@@ -27,18 +27,18 @@ The language is hybrid of C++, CTalk and Java. It's mostly CTalk, but there are 
 ## MI-RUN Exam
 | **Question** | **Teacher's answer** | **My status** |
 |---|---|---|
-| Do I have to implement GC? | Yes | ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-ok.png) |
-| Do I have to implement bytecode interpreter? | Yes | ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-ok.png) |
-| Do I have to implement bytecode compiler? | Yes | ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-ok.png) |
-| Do I have to implement just-in-time compiler? | Yes | ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-ok.png) |
-| Do I have to implement XYZ? | Yes, of course! | ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-cancel.png) |
+| Do I have to implement GC? | Yes | ![](/icons/button-ok.png) |
+| Do I have to implement bytecode interpreter? | Yes | ![](/icons/button-ok.png) |
+| Do I have to implement bytecode compiler? | Yes | ![](/icons/button-ok.png) |
+| Do I have to implement just-in-time compiler? | Yes | ![](/icons/button-ok.png) |
+| Do I have to implement XYZ? | Yes, of course! | ![](/icons/button-cancel.png) |
 
 What optimization do I have to implement?
-* All known, ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-cancel.png)
-* dead code elimination, ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-ok.png)
-* constant folding, ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-ok.png)
-* abstract interpretation, ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/bulb.gif) _(it depends on definition)_
-* trace-based compilation, ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-ok.png)
-* custom compilation, ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/bulb.gif) _(somewhat)_
-* inlining, ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-cancel.png)
-* everything! ![](https://googledrive.com/host/0B5HN8hnWGZaPTVczUlpxbzIzblk/Projects/icons/button-cancel.png)
+* All known, ![](/icons/button-cancel.png)
+* dead code elimination, ![](/icons/button-ok.png)
+* constant folding, ![](/icons/button-ok.png)
+* abstract interpretation, ![](/icons/bulb.gif) _(it depends on definition)_
+* trace-based compilation, ![](/icons/button-ok.png)
+* custom compilation, ![](/icons/bulb.gif) _(somewhat)_
+* inlining, ![](/icons/button-cancel.png)
+* everything! ![](/icons/button-cancel.png)
