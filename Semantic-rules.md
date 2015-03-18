@@ -1,5 +1,3 @@
-# Semantic rules
-
 * All identifiers are case-sensitive.
 
 * There are [BuiltInFunctions built-in functions] for some basic operations.
