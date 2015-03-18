@@ -27,18 +27,18 @@ The language is hybrid of C++, CTalk and Java. It's mostly CTalk, but there are 
 ## MI-RUN Exam
 | **Question** | **Teacher's answer** | **My status** |
 |---|---|---|
-| Do I have to implement GC? | Yes | ![](/icons/button-ok.png) |
-| Do I have to implement bytecode interpreter? | Yes | ![](/icons/button-ok.png) |
-| Do I have to implement bytecode compiler? | Yes | ![](/icons/button-ok.png) |
-| Do I have to implement just-in-time compiler? | Yes | ![](/icons/button-ok.png) |
-| Do I have to implement XYZ? | Yes, of course! | ![](/icons/button-cancel.png) |
+| Do I have to implement GC? | Yes | ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-ok.png) |
+| Do I have to implement bytecode interpreter? | Yes | ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-ok.png) |
+| Do I have to implement bytecode compiler? | Yes | ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-ok.png) |
+| Do I have to implement just-in-time compiler? | Yes | ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-ok.png) |
+| Do I have to implement XYZ? | Yes, of course! | ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-cancel.png) |
 
 What optimization do I have to implement?
-* All known, ![](/icons/button-cancel.png)
-* dead code elimination, ![](/icons/button-ok.png)
-* constant folding, ![](/icons/button-ok.png)
-* abstract interpretation, ![](/icons/bulb.gif) _(it depends on definition)_
-* trace-based compilation, ![](/icons/button-ok.png)
-* custom compilation, ![](/icons/bulb.gif) _(somewhat)_
-* inlining, ![](/icons/button-cancel.png)
-* everything! ![](/icons/button-cancel.png)
+* All known, ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-cancel.png)
+* dead code elimination, ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-ok.png)
+* constant folding, ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-ok.png)
+* abstract interpretation, ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/bulb.gif) _(it depends on definition)_
+* trace-based compilation, ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-ok.png)
+* custom compilation, ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/bulb.gif) _(somewhat)_
+* inlining, ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-cancel.png)
+* everything! ![](https://raw.githubusercontent.com/wiki/zitmen/its-runtime/icons/button-cancel.png)
